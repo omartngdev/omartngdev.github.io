@@ -1,0 +1,16 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Our studio</title><style>*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;
+background:#f4f6f9;color:#1d2430;line-height:1.5}header,main,footer{max-width:960px;margin:0 auto;padding:16px 20px}
+header{display:flex;align-items:center;justify-content:space-between}h1{font-size:28px;margin:8px 0}
+a{color:#1a7f6c}.lang a{margin-left:8px;text-decoration:none;font-weight:600;color:#5d6676}.lang a.on{color:#1a9e85}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px}
+.card{background:#fff;border:1px solid #d5dbe4;border-radius:14px;padding:14px;display:flex;gap:12px}
+.card img{width:64px;height:64px;border-radius:14px;flex:none}.card h3{margin:0 0 6px;font-size:16px}
+.btn{display:inline-block;margin:2px 6px 2px 0;padding:5px 10px;border-radius:8px;background:#1a9e85;color:#fff;
+text-decoration:none;font-size:13px}.hero img{width:128px;height:128px;border-radius:24px}
+.box{background:#fff;border:1px solid #d5dbe4;border-radius:14px;padding:18px 22px;white-space:pre-wrap}
+footer{color:#5d6676;font-size:14px}[lang=ru]{display:none}html.ru [lang=en]{display:none}
+html.ru [lang=ru]{display:revert}</style><script>(function(){var r=localStorage.getItem('lang')||((navigator.language||'').slice(0,2)==='ru'?'ru':'en');
+function s(l){document.documentElement.classList.toggle('ru',l==='ru');localStorage.setItem('lang',l);
+document.querySelectorAll('.lang a').forEach(function(a){a.classList.toggle('on',a.dataset.l===l)})}
+document.addEventListener('DOMContentLoaded',function(){s(r);document.querySelectorAll('.lang a').forEach(function(a){
+a.onclick=function(e){e.preventDefault();s(a.dataset.l)}})})})();</script></head><body><header><a href="index.html" style="text-decoration:none;color:inherit"><strong>Our studio</strong></a><span class="lang"><a href="#" data-l="en">EN</a><a href="#" data-l="ru">RU</a></span></header><main><h1>Our studio</h1><p lang="en">We make casual mobile games for Android, published on RuStore, Xiaomi GetApps and Huawei AppGallery.</p><p lang="ru">Мы делаем казуальные мобильные игры для Android: RuStore, Xiaomi GetApps и Huawei AppGallery.</p><h2><span lang="en">Our games</span><span lang="ru">Наши игры</span></h2><div class="grid"></div></main><footer>© 2026 Our studio · <a href="privacy.html"><span lang="en">Privacy policy</span><span lang="ru">Политика конфиденциальности</span></a></footer></body></html>
